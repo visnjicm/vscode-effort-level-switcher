@@ -56,10 +56,11 @@ function formatKey(key) {
 
 function updateStatusItem() {
   const settings = readSettings();
-  statusItem.text = `$(dashboard) ${lastLevel ? shortcuts.levelLabel(lastLevel) : 'Effort'}`;
+  // Only the level a shortcut last set is known, not the current chat's level, so the text shows no level.
+  statusItem.text = '$(dashboard) Effort';
   const lines = ['Effort Level Switcher'];
   if (lastLevel) {
-    lines.push(`Last set: ${shortcuts.levelLabel(lastLevel)} for ${agentLabel(lastAgent)}`);
+    lines.push(`Last set by a shortcut: ${shortcuts.levelLabel(lastLevel)} for ${agentLabel(lastAgent)}`);
   }
   lines.push('');
   for (const level of shortcuts.LEVELS) {

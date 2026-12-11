@@ -2,7 +2,7 @@
   "name": "effort-level-switcher",
   "displayName": "Effort Level Switcher",
   "description": "Switch the Effort Level (reasoning effort, thinking level) of your GitHub Copilot Chat model with a keyboard shortcut: cycle through the levels or jump straight to one, without changing your agent.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "visnjicm",
   "license": "MIT",
   "icon": "images/icon.png",

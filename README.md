@@ -22,8 +22,11 @@ Plain JavaScript with no dependencies and no build step.
 - **Chat focus:** the shortcuts work while the chat has focus, for example while you type a message.
 - **Other agents:** on an agent you didn't check, the shortcuts show a message instead of changing anything.
 - **This chat only:** the new level applies to the chat you are in.
-- **Status bar:** shows the level the shortcuts last set. It doesn't see changes you make in the model
-  picker.
+- **Ctrl+Alt+E in another chat:** VS Code doesn't tell extensions a chat's current level, so Ctrl+Alt+E
+  steps on from the level a shortcut last set, in any chat. After you move to another chat, the first press
+  can land on the level that chat already has. Ctrl+Alt+1 to Ctrl+Alt+5 always set exactly that level.
+- **Status bar:** **Effort** opens the agent list. Its tooltip lists the shortcuts and the level a
+  shortcut last set. The model picker shows the current chat's level.
 
 ## Settings
 
@@ -74,7 +77,7 @@ Requires [Node.js](https://nodejs.org/) for the tests and packaging.
 ```powershell
 npm test
 npx @vscode/vsce package
-code --install-extension effort-level-switcher-0.1.0.vsix
+code --install-extension effort-level-switcher-0.1.1.vsix
 ```
 
 Use the `.vsix` file name that `vsce` prints.
