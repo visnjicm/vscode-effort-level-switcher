@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<!-- Text uses the Selawik font (SIL Open Font License); install it before re-rendering. -->
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient></defs>
+<rect width="256" height="256" rx="44" fill="url(#g)"/>
+<text x="8" y="52" font-family="Selawik" font-weight="600" font-size="18" fill="#FFFFFF">Effort Level</text>
+<path fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="M29.7 89 C29.7 71 64.4 71 64.4 88 M59.9 83 L64.4 89 L68.9 83 M76.4 89 C76.4 71 113.4 71 113.4 88 M108.9 83 L113.4 89 L117.9 83 M125.4 89 C125.4 71 170.4 71 170.4 88 M165.9 83 L170.4 89 L174.9 83 M182.4 89 C182.4 71 225.7 71 225.7 88 M221.2 83 L225.7 89 L230.2 83 M231.7 137 V148 A8 8 0 0 1 223.7 156 H31.7 A8 8 0 0 1 23.7 148 V138 M19.2 143 L23.7 137 L28.2 143"/>
+<rect x="5.75" y="92.75" width="244.5" height="40.5" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<rect x="139.15" y="95.75" width="74.5" height="34.5" rx="5" fill="#EDE9FE" stroke="#7C3AED" stroke-width="1.75"/>
+<g font-family="Selawik" font-size="14" text-anchor="middle" fill="#4B5563"><text x="23.7" y="118">Low</text><text x="70.4" y="118">Medium</text><text x="119.4" y="118">High</text><text x="176.4" y="118" font-weight="700" fill="#4C1D95">Extra High</text><text x="231.7" y="118">Max</text></g>
+<g font-family="Selawik" font-weight="600" font-size="22" text-anchor="middle">
+<rect x="34" y="179" width="58" height="38" rx="7" fill="#1E1B4B" fill-opacity="0.35"/><rect x="114" y="179" width="48" height="38" rx="7" fill="#1E1B4B" fill-opacity="0.35"/><rect x="184" y="179" width="38" height="38" rx="7" fill="#1E1B4B" fill-opacity="0.35"/>
+<rect x="34" y="176" width="58" height="38" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/><rect x="114" y="176" width="48" height="38" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/><rect x="184" y="176" width="38" height="38" rx="7" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+<text x="63" y="202" fill="#4C1D95">Ctrl</text><text x="138" y="202" fill="#4C1D95">Alt</text><text x="203" y="202" fill="#4C1D95">E</text>
+<text x="103" y="202" font-weight="400" fill="#FFFFFF">+</text><text x="173" y="202" font-weight="400" fill="#FFFFFF">+</text>
+</g>
+</svg>

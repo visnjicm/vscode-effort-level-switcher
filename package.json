@@ -1,0 +1,177 @@
+{
+  "name": "effort-level-switcher",
+  "displayName": "Effort Level Switcher",
+  "description": "Switch the Effort Level (reasoning effort, thinking level) of your GitHub Copilot Chat model with a keyboard shortcut: cycle through the levels or jump straight to one, without changing your agent.",
+  "version": "0.1.0",
+  "publisher": "visnjicm",
+  "license": "MIT",
+  "icon": "images/icon.png",
+  "keywords": [
+    "copilot",
+    "github copilot",
+    "copilot chat",
+    "chat",
+    "ai",
+    "llm",
+    "effort",
+    "effort level",
+    "reasoning",
+    "reasoning effort",
+    "reasoning level",
+    "thinking",
+    "thinking level",
+    "thinking effort",
+    "thinking mode",
+    "thinking budget",
+    "model effort",
+    "cycle",
+    "toggle",
+    "switch",
+    "keyboard shortcuts",
+    "keybindings",
+    "hotkey",
+    "agents",
+    "custom agents",
+    "model picker"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/visnjicm/vscode-effort-level-switcher.git"
+  },
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "vscode:uninstall": "node ./uninstall.js"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "effortLevelSwitcher.chooseAgents",
+        "title": "Choose Agents",
+        "category": "Effort Level Switcher"
+      },
+      {
+        "command": "effortLevelSwitcher.createHelperAgents",
+        "title": "Create Helper Agents",
+        "category": "Effort Level Switcher"
+      },
+      {
+        "command": "effortLevelSwitcher.setLevel",
+        "title": "Set Effort Level",
+        "category": "Effort Level Switcher"
+      },
+      {
+        "command": "effortLevelSwitcher.cycle",
+        "title": "Next Effort Level",
+        "category": "Effort Level Switcher"
+      },
+      {
+        "command": "effortLevelSwitcher.notSetUp",
+        "title": "Agent Not Set Up",
+        "category": "Effort Level Switcher"
+      }
+    ],
+    "menus": {
+      "commandPalette": [
+        {
+          "command": "effortLevelSwitcher.setLevel",
+          "when": "false"
+        },
+        {
+          "command": "effortLevelSwitcher.cycle",
+          "when": "false"
+        },
+        {
+          "command": "effortLevelSwitcher.notSetUp",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Effort Level Switcher",
+      "properties": {
+        "effortLevelSwitcher.agents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "default": [
+            "agent"
+          ],
+          "scope": "application",
+          "markdownDescription": "Agents the effort shortcuts work with, by the `name` in their agent file. `agent` is the built-in Agent and `ask` is Ask. On other agents the shortcuts show a message instead. Run **Effort Level Switcher: Choose Agents** to pick them from a list."
+        },
+        "effortLevelSwitcher.cycle": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "low",
+              "medium",
+              "high",
+              "xhigh",
+              "max"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1,
+          "default": [
+            "low",
+            "medium",
+            "high",
+            "xhigh",
+            "max"
+          ],
+          "scope": "application",
+          "markdownDescription": "Effort levels the `cycle` shortcut in `#effortLevelSwitcher.keys#` steps through, in order. After the last one it starts again at the first. `xhigh` is Extra High."
+        },
+        "effortLevelSwitcher.keys": {
+          "type": "object",
+          "properties": {
+            "low": {
+              "type": "string",
+              "description": "Shortcut that sets Low."
+            },
+            "medium": {
+              "type": "string",
+              "description": "Shortcut that sets Medium."
+            },
+            "high": {
+              "type": "string",
+              "description": "Shortcut that sets High."
+            },
+            "xhigh": {
+              "type": "string",
+              "description": "Shortcut that sets Extra High."
+            },
+            "max": {
+              "type": "string",
+              "description": "Shortcut that sets Max."
+            },
+            "cycle": {
+              "type": "string",
+              "description": "Shortcut that steps to the next level in the cycle."
+            }
+          },
+          "additionalProperties": false,
+          "default": {
+            "low": "ctrl+alt+1",
+            "medium": "ctrl+alt+2",
+            "high": "ctrl+alt+3",
+            "xhigh": "ctrl+alt+4",
+            "max": "ctrl+alt+5",
+            "cycle": "ctrl+alt+e"
+          },
+          "scope": "application",
+          "markdownDescription": "Keyboard shortcut for each effort level, and `cycle` for stepping through the levels in `#effortLevelSwitcher.cycle#`. Use VS Code's key format, for example `ctrl+alt+3`. Leave a shortcut empty to turn it off."
+        }
+      }
+    }
+  }
+}

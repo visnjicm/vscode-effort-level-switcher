@@ -1,0 +1,10 @@
+# Package only the files the extension needs
+**
+!extension.js
+!agents.js
+!shortcuts.js
+!uninstall.js
+!package.json
+!README.md
+!LICENSE
+!images/icon.png

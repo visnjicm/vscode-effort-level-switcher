@@ -1,0 +1,4 @@
+# Packaged extensions
+*.vsix
+
+node_modules/
